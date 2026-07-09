@@ -1,7 +1,7 @@
 # Hi, I'm Sergey
 
 Head of Legal Operations with 20+ years in M&A, corporate governance, and
-compliance. I'm not a software engineer by training. For the past year I've
+compliance. I'm not a software engineer by training. For the past six months I've
 been designing and running a production multi-agent AI system that handles
 real legal and operational work every day.
 
@@ -20,5 +20,6 @@ real legal and operational work every day.
 - Measuring legal work in numbers. My favorite unit is FTE recovered, and my
   least favorite is an adjective.
 
+**Currently:** relocating to the Washington, DC metro area (August 2026).
 Open to conversations about Legal Ops + AI. The fastest way to reach me is
 [LinkedIn](https://www.linkedin.com/in/stikhonchuk).
