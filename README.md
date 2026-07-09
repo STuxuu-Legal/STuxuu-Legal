@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Sergey
 
-<!--
-**STuxuu-Legal/STuxuu-Legal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Head of Legal Operations with 20+ years in M&A, corporate governance, and
+compliance. I'm not a software engineer by training. For the past year I've
+been designing and running a production multi-agent AI system that handles
+real legal and operational work every day.
 
-Here are some ideas to get you started:
+**Where to look:**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [legalops-ai-architecture](https://github.com/STuxuu-Legal/legalops-ai-architecture):
+  the architecture showcase. Five-layer agent memory, an always-on agent
+  platform, decision and safety patterns. Includes sanitized specs, red-team
+  templates, and a working search tool.
+
+**What I care about:**
+
+- The intersection of legal operations and AI engineering: systems that
+  respect NDA boundaries, data locality, and governance, because that is what
+  a legal department checks before adopting agents.
+- Measuring legal work in numbers. My favorite unit is FTE recovered, and my
+  least favorite is an adjective.
+
+Open to conversations about Legal Ops + AI. The fastest way to reach me is
+[LinkedIn](https://www.linkedin.com/in/stikhonchuk).
